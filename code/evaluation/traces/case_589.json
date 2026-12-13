@@ -1,0 +1,27 @@
+{
+  "case_id": "case_589",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-17",
+  "objective": "net_value",
+  "algorithm_used": "constrained_greedy_lp",
+  "allocations": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope_id": "scope_1037",
+      "allocation_usd": 125.0,
+      "is_estimated_outcome": false,
+      "objective_score_per_dollar": 4.5572,
+      "assumption_note": "Observed net contribution $4.5572 per ad dollar."
+    }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "validation_valid": true,
+  "creative_cache_hits": 0,
+  "creative_cache_misses": 0,
+  "ab_tests_analyzed": [],
+  "proposed_experiments": [],
+  "evidence_ref_count": 11,
+  "optimization_time_ms": 0.176,
+  "llm_calls": 0,
+  "llm_tokens": 0
+}

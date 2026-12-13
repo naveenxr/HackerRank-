@@ -1,0 +1,27 @@
+{
+  "case_id": "case_63",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-13",
+  "objective": "max_confirmed_outcomes",
+  "algorithm_used": "discrete_indivisible_selection",
+  "allocations": [
+    {
+      "ad_variant_id": "ad_28",
+      "scope_id": "scope_345",
+      "allocation_usd": 131.0,
+      "is_estimated_outcome": true,
+      "objective_score_per_dollar": 0.114504,
+      "assumption_note": "Estimated 15 whole outcomes for $131 block assuming historical outcomes-per-dollar rate holds."
+    }
+  ],
+  "unallocated_budget_usd": 14.0,
+  "validation_valid": true,
+  "creative_cache_hits": 0,
+  "creative_cache_misses": 0,
+  "ab_tests_analyzed": [],
+  "proposed_experiments": [],
+  "evidence_ref_count": 14,
+  "optimization_time_ms": 0.29,
+  "llm_calls": 0,
+  "llm_tokens": 0
+}

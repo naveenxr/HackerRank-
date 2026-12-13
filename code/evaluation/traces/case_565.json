@@ -1,0 +1,29 @@
+{
+  "case_id": "case_565",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-28",
+  "objective": "cost_per_outcome",
+  "algorithm_used": "constrained_greedy_lp",
+  "allocations": [
+    {
+      "ad_variant_id": "ad_184",
+      "scope_id": "scope_239",
+      "allocation_usd": 120.0,
+      "is_estimated_outcome": false,
+      "objective_score_per_dollar": 0.178571,
+      "assumption_note": "Observed historical CPO=$5.6 (0.1786 outcomes/$)."
+    }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "validation_valid": true,
+  "creative_cache_hits": 3,
+  "creative_cache_misses": 0,
+  "ab_tests_analyzed": [
+    "ab-test_565"
+  ],
+  "proposed_experiments": [],
+  "evidence_ref_count": 16,
+  "optimization_time_ms": 0.323,
+  "llm_calls": 1,
+  "llm_tokens": 1298
+}

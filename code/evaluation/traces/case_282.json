@@ -1,0 +1,27 @@
+{
+  "case_id": "case_282",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-15",
+  "objective": "net_value",
+  "algorithm_used": "discrete_indivisible_selection",
+  "allocations": [
+    {
+      "ad_variant_id": "ad_34",
+      "scope_id": "scope_471",
+      "allocation_usd": 150.0,
+      "is_estimated_outcome": true,
+      "objective_score_per_dollar": 0.458333,
+      "assumption_note": "Estimated net value $68.75 from 25 projected outcomes at unit value $9.4 minus $0.65 incentive and $150 reservation."
+    }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "validation_valid": true,
+  "creative_cache_hits": 0,
+  "creative_cache_misses": 0,
+  "ab_tests_analyzed": [],
+  "proposed_experiments": [],
+  "evidence_ref_count": 14,
+  "optimization_time_ms": 0.498,
+  "llm_calls": 0,
+  "llm_tokens": 0
+}

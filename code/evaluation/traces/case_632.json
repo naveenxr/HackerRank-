@@ -1,0 +1,29 @@
+{
+  "case_id": "case_632",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-25",
+  "objective": "cost_per_outcome",
+  "algorithm_used": "constrained_greedy_lp",
+  "allocations": [
+    {
+      "ad_variant_id": "ad_168",
+      "scope_id": "scope_194",
+      "allocation_usd": 155.0,
+      "is_estimated_outcome": false,
+      "objective_score_per_dollar": 0.225225,
+      "assumption_note": "Observed historical CPO=$4.44 (0.2252 outcomes/$)."
+    }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "validation_valid": true,
+  "creative_cache_hits": 4,
+  "creative_cache_misses": 1,
+  "ab_tests_analyzed": [
+    "ab-test_632"
+  ],
+  "proposed_experiments": [],
+  "evidence_ref_count": 13,
+  "optimization_time_ms": 0.335,
+  "llm_calls": 2,
+  "llm_tokens": 3286
+}

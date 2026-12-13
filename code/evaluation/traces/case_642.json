@@ -1,0 +1,34 @@
+{
+  "case_id": "case_642",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-24",
+  "objective": "cost_per_outcome",
+  "algorithm_used": "discrete_indivisible_selection",
+  "allocations": [
+    {
+      "ad_variant_id": "ad_107",
+      "scope_id": "scope_1462",
+      "allocation_usd": 140.0,
+      "is_estimated_outcome": false,
+      "objective_score_per_dollar": 0.124224,
+      "assumption_note": "Observed historical CPO=$8.05 (0.1242 outcomes/$)."
+    }
+  ],
+  "unallocated_budget_usd": 0.0,
+  "validation_valid": true,
+  "creative_cache_hits": 4,
+  "creative_cache_misses": 1,
+  "ab_tests_analyzed": [
+    "ab-test_642"
+  ],
+  "proposed_experiments": [
+    [
+      "Current control variant",
+      "Single-variable treatment variant"
+    ]
+  ],
+  "evidence_ref_count": 13,
+  "optimization_time_ms": 0.35,
+  "llm_calls": 3,
+  "llm_tokens": 0
+}

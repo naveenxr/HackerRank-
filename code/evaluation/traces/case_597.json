@@ -1,0 +1,27 @@
+{
+  "case_id": "case_597",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-16",
+  "objective": "max_confirmed_outcomes",
+  "algorithm_used": "constrained_greedy_lp",
+  "allocations": [
+    {
+      "ad_variant_id": "ad_11",
+      "scope_id": "scope_642",
+      "allocation_usd": 62.0,
+      "is_estimated_outcome": false,
+      "objective_score_per_dollar": 0.136799,
+      "assumption_note": "Observed 12 qualifying outcomes at CPO=$7.31."
+    }
+  ],
+  "unallocated_budget_usd": 63.0,
+  "validation_valid": true,
+  "creative_cache_hits": 0,
+  "creative_cache_misses": 0,
+  "ab_tests_analyzed": [],
+  "proposed_experiments": [],
+  "evidence_ref_count": 9,
+  "optimization_time_ms": 0.64,
+  "llm_calls": 0,
+  "llm_tokens": 0
+}

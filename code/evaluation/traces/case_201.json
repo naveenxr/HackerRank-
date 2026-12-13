@@ -1,0 +1,35 @@
+{
+  "case_id": "case_201",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-25",
+  "objective": "cost_per_outcome",
+  "algorithm_used": "constrained_greedy_lp",
+  "allocations": [
+    {
+      "ad_variant_id": "ad_41",
+      "scope_id": "scope_760",
+      "allocation_usd": 80.0,
+      "is_estimated_outcome": false,
+      "objective_score_per_dollar": 0.18018,
+      "assumption_note": "Observed historical CPO=$5.55 (0.1802 outcomes/$)."
+    },
+    {
+      "ad_variant_id": "ad_42",
+      "scope_id": "scope_761",
+      "allocation_usd": 35.0,
+      "is_estimated_outcome": false,
+      "objective_score_per_dollar": 0.060606,
+      "assumption_note": "Observed historical CPO=$16.5 (0.0606 outcomes/$)."
+    }
+  ],
+  "unallocated_budget_usd": 45.0,
+  "validation_valid": true,
+  "creative_cache_hits": 0,
+  "creative_cache_misses": 0,
+  "ab_tests_analyzed": [],
+  "proposed_experiments": [],
+  "evidence_ref_count": 14,
+  "optimization_time_ms": 0.339,
+  "llm_calls": 0,
+  "llm_tokens": 0
+}

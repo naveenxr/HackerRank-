@@ -1,0 +1,18 @@
+{
+  "case_id": "case_470",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-24",
+  "objective": "net_value",
+  "algorithm_used": "no_eligible_spend",
+  "allocations": [],
+  "unallocated_budget_usd": 135.0,
+  "validation_valid": true,
+  "creative_cache_hits": 0,
+  "creative_cache_misses": 0,
+  "ab_tests_analyzed": [],
+  "proposed_experiments": [],
+  "evidence_ref_count": 14,
+  "optimization_time_ms": 0.421,
+  "llm_calls": 0,
+  "llm_tokens": 0
+}

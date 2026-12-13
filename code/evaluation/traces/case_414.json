@@ -1,0 +1,40 @@
+{
+  "case_id": "case_414",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-23",
+  "objective": "cost_per_outcome",
+  "algorithm_used": "constrained_greedy_lp",
+  "allocations": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope_id": "scope_321",
+      "allocation_usd": 73.0,
+      "is_estimated_outcome": false,
+      "objective_score_per_dollar": 0.282486,
+      "assumption_note": "Observed historical CPO=$3.54 (0.2825 outcomes/$)."
+    },
+    {
+      "ad_variant_id": "ad_93",
+      "scope_id": "scope_322",
+      "allocation_usd": 70.0,
+      "is_estimated_outcome": false,
+      "objective_score_per_dollar": 0.206612,
+      "assumption_note": "Observed historical CPO=$4.84 (0.2066 outcomes/$)."
+    }
+  ],
+  "unallocated_budget_usd": 41.0,
+  "validation_valid": true,
+  "creative_cache_hits": 3,
+  "creative_cache_misses": 0,
+  "ab_tests_analyzed": [],
+  "proposed_experiments": [
+    [
+      "Arm 1: Size cue shown on product page",
+      "Arm 2: Standard product page without size cue"
+    ]
+  ],
+  "evidence_ref_count": 13,
+  "optimization_time_ms": 0.414,
+  "llm_calls": 2,
+  "llm_tokens": 1577
+}

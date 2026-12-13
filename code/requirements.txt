@@ -1,0 +1,12 @@
+pandas>=2.2
+numpy>=2.0
+pydantic>=2.7
+pillow>=10.0
+google-genai>=1.0
+openai>=1.30
+python-dotenv>=1.0
+pytest>=8.0
+imageio-ffmpeg>=0.5
+fastapi>=0.115
+uvicorn>=0.30
+
