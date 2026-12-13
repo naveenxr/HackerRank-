@@ -82,6 +82,12 @@ npm run start
 All original CLI modes in `code/main.py` remain unchanged:
 
 ```powershell
+# Reproduce scored root output.csv (Option B: targeted Gemini + multimodal + deterministic optimizer)
+python code/main.py --mode scored --fresh
+
+# Fast offline deterministic reproduction without Gemini API calls
+python code/main.py --mode scored --fresh --no-llm --no-media
+
 # Run deterministic sample benchmark (37 cases)
 python code/main.py --mode sample --no-llm --no-media
 
@@ -100,5 +106,14 @@ python -m pytest code/tests/test_api.py -v
 
 # Full offline deterministic + mocked AI + API test suite
 python -m pytest code/tests -v -k "not live_gemini"
+
+# Complete test suite (including live Gemini multimodal integration tests)
+python -m pytest code/tests -v
 ```
+
+## 7. Decision Pipeline, Evaluation & Reproducibility
+
+- **How comparison results are used**: `code/engine/historical_analyzer.py` and `code/agents/comparison_agent.py` load completed A/B comparisons strictly prior to each request's `as_of` cutoff. They inspect `varied` vs `held_fixed` factors and reporting-window compatibility before attributing any lift to a creative change. Valid comparisons are surfaced in `comparisons_json` and `rationale`; inconclusive or confounded comparisons emit causal warnings and drive structured `proposed_test` recommendations.
+- **How the evaluator reviews decisions**: `code/evaluation/evaluate.py` checks exact 8-column UTF-8 LF CSV formatting, unique coverage of all 500 scored `case_id`s, zero overlap with `sample_marketing_requests.csv`, strict budget reconciliation (`allocated + unallocated == budget_usd`), per-ad spend caps, remaining capacity, scope/placement eligibility, secondary constraint limits, `as_of` date enforcement, and `evidence_refs` provenance. Per-case verdicts live in `code/evaluation/evaluation.md`.
+- **Model costs & nondeterminism**: Deterministic retrieval, metric calculation, secondary constraint checks, and budget optimization are 100% reproducible from the dataset. Live Gemini calls (creative inspection, semantic parsing, and rationale phrasing) introduce mild natural-language variation and depend on API availability/rate-limit fallbacks. The submitted `output.csv` run recorded `388` model calls (`gemini-3.1-flash-lite` + `gemini-3.5-flash-lite`), `684,855` total tokens, `311` creative cache hits / `167` misses, and an estimated cost of `$0.096246` (documented in `code/evaluation/usage_report.md`).
 
